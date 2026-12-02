@@ -4,3 +4,9 @@ numpy==2.4.6
 joblib==1.6.0
 streamlit>=1.40,<2
 plotly>=5,<7
+shap
+matplotlib
+fastapi
+uvicorn
+pytest
+httpx
