@@ -1,0 +1,14 @@
+venv/
+venv312/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.zip
+.vscode/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
